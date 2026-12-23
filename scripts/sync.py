@@ -51,6 +51,7 @@ BLACK_RAW = "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/mast
 # Layer 3: local category file -> MetaCubeX geosite categories (live, daily).
 GEOSITE_RAW = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/"
 GEOSITE_MAP = {
+    "AI_Rules.list": ["category-ai-!cn", "openai", "anthropic", "google-gemini"],
     "Telegram.list": ["telegram"],
     "Twitter.list": ["twitter", "x"],
     "YouTube.list": ["youtube"],
