@@ -1,0 +1,8 @@
+# NAME: Custom
+# Personal override rules. Never overwritten by the sync workflow.
+# Subscribe to this file FIRST in Loon (highest priority) with the
+# policy you want, or split into several subscriptions per policy.
+#
+# Examples (uncomment to enable):
+# DOMAIN-SUFFIX,colsine.com
+# DOMAIN-SUFFIX,232332.xyz
