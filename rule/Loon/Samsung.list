@@ -1,0 +1,35 @@
+# NAME: Samsung
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:47
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+DOMAIN-SUFFIX,anrdoezrs.net
+DOMAIN-SUFFIX,galaxyappstore.com
+DOMAIN-SUFFIX,galaxymobile.jp
+DOMAIN-SUFFIX,game-platform.net
+DOMAIN-SUFFIX,knoxemm.com
+DOMAIN-SUFFIX,samsung.com
+DOMAIN-SUFFIX,samsungapps.com
+DOMAIN-SUFFIX,samsungcloud.com
+DOMAIN-SUFFIX,samsungdm.com
+DOMAIN-SUFFIX,samsungeshop.com.cn
+DOMAIN-SUFFIX,samsunggalaxyfriends.com
+DOMAIN-SUFFIX,samsungknox.com
+DOMAIN-SUFFIX,samsungqbe.com
+# Live additions from MetaCubeX/meta-rules-dat geosite
+DOMAIN-SUFFIX,ospserver.net
+DOMAIN-SUFFIX,samsung
+DOMAIN-SUFFIX,samsung.com.cn
+DOMAIN-SUFFIX,samsungadhub.com
+DOMAIN-SUFFIX,samsungads.com
+DOMAIN-SUFFIX,samsungcloudcn.com
+DOMAIN-SUFFIX,samsungconsent.com
+DOMAIN-SUFFIX,samsunghealth.com
+DOMAIN-SUFFIX,samsunghealthcn.com
+DOMAIN-SUFFIX,samsungiotcloud.com
+DOMAIN-SUFFIX,samsungiots.com
+DOMAIN-SUFFIX,samsungosp.com
+DOMAIN-SUFFIX,samsungrs.com
+DOMAIN-SUFFIX,smartthings.com
+DOMAIN-SUFFIX,xn--cg4bki
