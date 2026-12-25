@@ -1568,23 +1568,3 @@ edge.apple
 icons.axm-usercontent-apple.com
 lookup-api.apple.com.edgekey.net
 p-events-delivery.akamaized.net
-# Live additions from MetaCubeX/meta-rules-dat geosite
-.advertising.apple.com
-.api-adservices.apple.com
-.apple
-.apple-studies.com
-.apple-support.akadns.net
-.apple.com.akadns.net
-.apple.com.edgekey.net
-.axm-usercontent-apple.com
-.captive.apple.com
-.cdn-apple.com.akadns.net
-.courier-push-apple.com.akadns.net
-.iad.apple.com
-.iadsdk.apple.com
-.icloud.com.akadns.net
-.icloud.com.edgekey.net
-.itunes-apple.com.akadns.net
-.ls-apple.com.akadns.net
-.origin-apple.com.akadns.net
-.push-apple.com.akadns.net
