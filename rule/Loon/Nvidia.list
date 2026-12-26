@@ -66,3 +66,10 @@ DOMAIN-SUFFIX,tegrazone.co.kr
 DOMAIN-SUFFIX,tegrazone.com
 DOMAIN-SUFFIX,tegrazone.jp
 DOMAIN-SUFFIX,tegrazone.kr
+# Live additions from MetaCubeX/meta-rules-dat geosite
+DOMAIN,cn.download.nvidia.com
+DOMAIN,nvidia.custhelp.com
+DOMAIN,nvidia.tt.omtrdc.net
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co

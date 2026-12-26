@@ -11,3 +11,6 @@ DOMAIN-SUFFIX,notion.com
 DOMAIN-SUFFIX,notion.new
 DOMAIN-SUFFIX,notion.site
 DOMAIN-SUFFIX,notion.so
+# Live additions from MetaCubeX/meta-rules-dat geosite
+DOMAIN-SUFFIX,notion-status.com
+DOMAIN-SUFFIX,notionusercontent.com
