@@ -170,6 +170,27 @@ def geosite_rules(text):
     return rules
 
 
+# Files refreshed from blackmatrix7 this run. Geosite/rule unions onto
+# these start from a fresh snapshot each day, so unioning is safe. A file
+# with no snapshot base (e.g. AI_Rules.list) must be rebuilt instead,
+# otherwise rules removed upstream linger forever and the file only grows.
+REFRESHED = set()
+
+
+def rebuild_rules(path, rules, note):
+    """Replace a file with exactly `rules`, keeping the old copy if the
+    new set looks truncated (<50% of the existing line count)."""
+    lines = [f"# {note}"] + sorted(set(rules))
+    data = ("\n".join(lines) + "\n").encode()
+    if os.path.exists(path):
+        with open(path, "rb") as f:
+            old_lines = sum(1 for _ in f)
+        if old_lines > 100 and len(lines) < old_lines * 0.5:
+            print(f"keep old (rebuild too small): {path}")
+            return "kept_old"
+    return save(path, data)
+
+
 def union_rules(path, new_rules, note):
     """Append rules not already present in the local file. Returns save() result."""
     existing = []
@@ -212,6 +233,7 @@ def main():
             if not valid(data, dest):
                 print(f"keep old (invalid): {p}")
                 return "kept_old"
+            REFRESHED.add(os.path.basename(p))
             return save(dest, data)
         except Exception as e:
             print(f"failed: {p}: {e}", file=sys.stderr)
@@ -249,7 +271,11 @@ def main():
                 return "failed"
         if not rules:
             return "failed"
-        result = union_rules(dest, rules, "Live additions from MetaCubeX/meta-rules-dat geosite")
+        note = "Live additions from MetaCubeX/meta-rules-dat geosite"
+        if name in REFRESHED:
+            result = union_rules(dest, rules, note)
+        else:
+            result = rebuild_rules(dest, rules, note)
         # Keep a _Domain companion (domain-set) in step when one exists.
         domain_dest = dest[:-len(".list")] + "_Domain.list"
         if os.path.exists(domain_dest):
@@ -270,7 +296,11 @@ def main():
             rules = [ln.strip() for ln in text.splitlines()
                      if ln.strip() and not ln.startswith("#")
                      and ln.startswith(("DOMAIN", "IP-CIDR", "URL-REGEX", "USER-AGENT"))]
-            stats[union_rules(dest, rules, f"Live additions from {url}")] += 1
+            note = f"Live additions from {url}"
+            if name in REFRESHED:
+                stats[union_rules(dest, rules, note)] += 1
+            else:
+                stats[rebuild_rules(dest, rules, note)] += 1
         except Exception as e:
             stats["failed"] += 1
             print(f"failed union {name}: {e}", file=sys.stderr)
