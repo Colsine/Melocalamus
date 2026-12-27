@@ -33,6 +33,3 @@ DOMAIN-SUFFIX,discordsays.com
 DOMAIN-SUFFIX,discordstatus.com
 DOMAIN-SUFFIX,hammerandchisel.ssl.zendesk.com
 DOMAIN-SUFFIX,watchanimeattheoffice.com
-# Live additions from MetaCubeX/meta-rules-dat geosite
-DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
-DOMAIN,hammerandchisel.ssl.zendesk.com

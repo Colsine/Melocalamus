@@ -577,11 +577,3 @@ IP-CIDR,54.162.243.80/32,no-resolve
 IP-CIDR,54.173.34.141/32,no-resolve
 IP-CIDR,54.235.23.242/32,no-resolve
 IP-CIDR,54.93.124.31/32,no-resolve
-# Live additions from MetaCubeX/meta-rules-dat geosite
-DOMAIN,fbcdn-a.akamaihd.net
-DOMAIN-SUFFIX,analytics.facebook.com
-DOMAIN-SUFFIX,fb.gg
-DOMAIN-SUFFIX,fb.watch
-DOMAIN-SUFFIX,fbwat.ch
-DOMAIN-SUFFIX,pixel.facebook.com
-DOMAIN-SUFFIX,tfbnw.net
