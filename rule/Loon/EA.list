@@ -1,8 +1,12 @@
-# Live additions from MetaCubeX/meta-rules-dat geosite
-DOMAIN,cloudsync-prod.s3.amazonaws.com
-DOMAIN,ea.tt.omtrdc.net
-DOMAIN,eaassets-a.akamaihd.net
-DOMAIN,origin-a.akamaihd.net
+# NAME: EA
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:15:09
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 163
+# TOTAL: 165
+DOMAIN,eaasserts-a.akamaihd.net
+DOMAIN,originasserts.akamaized.net
 DOMAIN-SUFFIX,anthemgame.com
 DOMAIN-SUFFIX,anthemthegame.com
 DOMAIN-SUFFIX,apexlegends.com
@@ -28,6 +32,7 @@ DOMAIN-SUFFIX,camelotherald.com
 DOMAIN-SUFFIX,camelotherald.net
 DOMAIN-SUFFIX,capitalgames.com
 DOMAIN-SUFFIX,chillingo.com
+DOMAIN-SUFFIX,cloudsync-prod.s3.amazonaws.com
 DOMAIN-SUFFIX,cncrivals.com
 DOMAIN-SUFFIX,commandandconquer.com
 DOMAIN-SUFFIX,conquerwithcharacter.com
@@ -49,7 +54,9 @@ DOMAIN-SUFFIX,dungeonkeeper.com
 DOMAIN-SUFFIX,dungeonkeeper.com.cn
 DOMAIN-SUFFIX,ea-anz-press.com
 DOMAIN-SUFFIX,ea.com
+DOMAIN-SUFFIX,ea.tt.omtrdc.net
 DOMAIN-SUFFIX,eaaccess.com
+DOMAIN-SUFFIX,eaassets-a.akamaihd.net
 DOMAIN-SUFFIX,eablackbox.com
 DOMAIN-SUFFIX,eacashcard.com
 DOMAIN-SUFFIX,eacodigos.com
@@ -115,6 +122,7 @@ DOMAIN-SUFFIX,needforspeedtherun.com
 DOMAIN-SUFFIX,needforspeedtimeattack.com
 DOMAIN-SUFFIX,needforspeedundergroundeast.com
 DOMAIN-SUFFIX,nfsworld.com
+DOMAIN-SUFFIX,origin-a.akamaihd.net
 DOMAIN-SUFFIX,origin.com
 DOMAIN-SUFFIX,origin.tv
 DOMAIN-SUFFIX,plantsvszombies2.com
@@ -162,3 +170,8 @@ DOMAIN-SUFFIX,uoherald.com
 DOMAIN-SUFFIX,visceralgames.com
 DOMAIN-SUFFIX,xdsummit.com
 DOMAIN-SUFFIX,yogify.com
+# Live additions from MetaCubeX/meta-rules-dat geosite
+DOMAIN,cloudsync-prod.s3.amazonaws.com
+DOMAIN,ea.tt.omtrdc.net
+DOMAIN,eaassets-a.akamaihd.net
+DOMAIN,origin-a.akamaihd.net
