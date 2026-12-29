@@ -40,6 +40,7 @@ IP-CIDR,202.160.128.0/22,no-resolve
 IP-CIDR,209.237.192.0/19,no-resolve
 IP-CIDR,69.195.160.0/19,no-resolve
 # Live additions from MetaCubeX/meta-rules-dat geosite
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
 DOMAIN-SUFFIX,twitter.map.fastly.net

@@ -199,6 +199,26 @@ IP-CIDR,172.110.32.0/21,no-resolve
 IP-CIDR,216.73.80.0/20,no-resolve
 IP-CIDR6,2620:120:e000::/40,no-resolve
 # Live additions from MetaCubeX/meta-rules-dat geosite
+DOMAIN,jnn-pa.googleapis.com
+DOMAIN,wide-youtube.l.google.com
+DOMAIN,youtube-ui.l.google.com
+DOMAIN,youtube.googleapis.com
+DOMAIN,youtubeembeddedplayer.googleapis.com
+DOMAIN,youtubei.googleapis.com
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,youtube-3rd-party.com
+DOMAIN-SUFFIX,youtube.co.it
+DOMAIN-SUFFIX,youtube.co.me
+DOMAIN-SUFFIX,youtube.co.ni
+DOMAIN-SUFFIX,youtube.co.nl
+DOMAIN-SUFFIX,youtube.co.rs
+DOMAIN-SUFFIX,youtube.com.cy
+DOMAIN-SUFFIX,youtube.com.kh
+DOMAIN-SUFFIX,youtube.ec
+DOMAIN-SUFFIX,youtube.hn
+DOMAIN-SUFFIX,youtube.id
+DOMAIN-SUFFIX,youtube.li
+DOMAIN-SUFFIX,youtubebrandcast.com
+DOMAIN-SUFFIX,youtubemusic.com
+DOMAIN-SUFFIX,youtubetv.com
