@@ -693,7 +693,6 @@ DOMAIN,collaborateppe.download.prss.microsoft.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,ctldl.windowsupdate.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,developer.microsoft.com
 DOMAIN,download.microsoft.com
@@ -714,7 +713,6 @@ DOMAIN,itacademy.download.prss.microsoft.com
 DOMAIN,itacademyuat.download.prss.microsoft.com
 DOMAIN,lex.download.prss.microsoft.com
 DOMAIN,lexuat.download.prss.microsoft.com
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,mbs.download.prss.microsoft.com
 DOMAIN,mpnbenefits.download.prss.microsoft.com
 DOMAIN,mpnbenefitsrtl.download.prss.microsoft.com
@@ -751,6 +749,7 @@ DOMAIN,volic.download.prss.microsoft.com
 DOMAIN,vscode.download.prss.microsoft.com
 DOMAIN,vz.download.prss.microsoft.com
 DOMAIN,windbg.download.prss.microsoft.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,azchcdna.com
 DOMAIN-SUFFIX,azchcdnb.com
@@ -783,6 +782,7 @@ DOMAIN-SUFFIX,azure-dns-7.cn
 DOMAIN-SUFFIX,azure-dns-8.cn
 DOMAIN-SUFFIX,azure-dns-9.cn
 DOMAIN-SUFFIX,azure-mobile.cn
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azureedge.us
 DOMAIN-SUFFIX,azurestaticapps.net
 DOMAIN-SUFFIX,bingparachute.com
@@ -825,7 +825,7 @@ DOMAIN-SUFFIX,githubstatus.com
 DOMAIN-SUFFIX,githubsupport.com
 DOMAIN-SUFFIX,githubuniverse.com
 DOMAIN-SUFFIX,githubusercontent.com
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,l-msedge.net
 DOMAIN-SUFFIX,minecraft-services.net
 DOMAIN-SUFFIX,minecraftservices.com

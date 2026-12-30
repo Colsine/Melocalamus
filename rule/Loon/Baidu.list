@@ -260,8 +260,10 @@ DOMAIN-SUFFIX,adscdn.baidu.com
 DOMAIN-SUFFIX,adx.xiaodutv.com
 DOMAIN-SUFFIX,afd.baidu.com
 DOMAIN-SUFFIX,afdconf.baidu.com
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,antpcdn.com
 DOMAIN-SUFFIX,baidu
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baifen.music.baidu.com
 DOMAIN-SUFFIX,bzclk.baidu.com
 DOMAIN-SUFFIX,cb.baidu.com
@@ -272,6 +274,7 @@ DOMAIN-SUFFIX,cpro.baidu.com
 DOMAIN-SUFFIX,cpro.baidustatic.com
 DOMAIN-SUFFIX,cpu.baidu.com
 DOMAIN-SUFFIX,cstm.baidu.com
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,drmcmm.baidu.com
 DOMAIN-SUFFIX,duiwai.baidu.com
 DOMAIN-SUFFIX,dup.baidustatic.com
