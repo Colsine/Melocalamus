@@ -835,6 +835,7 @@ DOMAIN,www.recaptcha-cn.net
 DOMAIN,www.recaptcha.net
 DOMAIN-SUFFIX,actifio.com
 DOMAIN-SUFFIX,ads.youtube.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adservice.google.com
 DOMAIN-SUFFIX,adtrafficquality.google
 DOMAIN-SUFFIX,ai.dev
@@ -871,6 +872,7 @@ DOMAIN-SUFFIX,googleadapis.l.google.com
 DOMAIN-SUFFIX,googleads-cn.com
 DOMAIN-SUFFIX,googleads.com
 DOMAIN-SUFFIX,googleadsserving.cn
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,googlezip.net
 DOMAIN-SUFFIX,guge
