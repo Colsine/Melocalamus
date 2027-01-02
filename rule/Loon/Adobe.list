@@ -1,12 +1,7 @@
-# NAME: Adobe
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:57
-# DOMAIN: 1
-# DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 135
-# TOTAL: 137
-DOMAIN,cc-ext-prod-pkgs.s3.amazonaws.com
+# Live additions from MetaCubeX/meta-rules-dat geosite
+DOMAIN,adobeereg.com
+DOMAIN,crl.versign.net
+DOMAIN,ood.opsource.net
 DOMAIN-SUFFIX,10xfotolia.com
 DOMAIN-SUFFIX,2o7.net
 DOMAIN-SUFFIX,acrobat.com
@@ -45,6 +40,7 @@ DOMAIN-SUFFIX,adobesign.com
 DOMAIN-SUFFIX,adobesigncdn.com
 DOMAIN-SUFFIX,adobespark.com
 DOMAIN-SUFFIX,adobess.com
+DOMAIN-SUFFIX,adobestats.io
 DOMAIN-SUFFIX,adobestock.com
 DOMAIN-SUFFIX,adobetag.com
 DOMAIN-SUFFIX,adobetarget.com
@@ -53,9 +49,9 @@ DOMAIN-SUFFIX,adobetechcomm.com
 DOMAIN-SUFFIX,adobetechcommcallback.com
 DOMAIN-SUFFIX,adobetechcommdemo.com
 DOMAIN-SUFFIX,adobexdplatform.com
+DOMAIN-SUFFIX,advertising.adobe.com
 DOMAIN-SUFFIX,assetsadobe.com
 DOMAIN-SUFFIX,authorxml.com
-DOMAIN-SUFFIX,bam.nr-data.net
 DOMAIN-SUFFIX,behance.net
 DOMAIN-SUFFIX,bluefootcms.com
 DOMAIN-SUFFIX,businesscatalyst.com
@@ -65,7 +61,6 @@ DOMAIN-SUFFIX,compresspdf.new
 DOMAIN-SUFFIX,cotolia.com
 DOMAIN-SUFFIX,creativecloud.com
 DOMAIN-SUFFIX,creativesdk.com
-DOMAIN-SUFFIX,demandbase.com
 DOMAIN-SUFFIX,demdex.net
 DOMAIN-SUFFIX,developria.com
 DOMAIN-SUFFIX,dollarfotoclub.com
@@ -89,10 +84,7 @@ DOMAIN-SUFFIX,fotolia.tv
 DOMAIN-SUFFIX,fotolja.com
 DOMAIN-SUFFIX,fptolia.com
 DOMAIN-SUFFIX,ftcdn.net
-DOMAIN-SUFFIX,geotrust.com
 DOMAIN-SUFFIX,gfotolia.com
-DOMAIN-SUFFIX,globalsign.com
-DOMAIN-SUFFIX,godaddy.com
 DOMAIN-SUFFIX,gostorego.com
 DOMAIN-SUFFIX,imagineecommerce.com
 DOMAIN-SUFFIX,macromedia.com
@@ -117,8 +109,6 @@ DOMAIN-SUFFIX,mktorest.com
 DOMAIN-SUFFIX,mktroute.com
 DOMAIN-SUFFIX,mobilemarketo.com
 DOMAIN-SUFFIX,motolia.com
-DOMAIN-SUFFIX,newrelic.com
-DOMAIN-SUFFIX,omniroot.com
 DOMAIN-SUFFIX,omniture.com
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,pdf.new
@@ -130,23 +120,11 @@ DOMAIN-SUFFIX,s2stagehance.com
 DOMAIN-SUFFIX,scene7.com
 DOMAIN-SUFFIX,sign.new
 DOMAIN-SUFFIX,sundanceignite2016.com
-DOMAIN-SUFFIX,symantec.com
-DOMAIN-SUFFIX,symcb.com
-DOMAIN-SUFFIX,symcd.com
 DOMAIN-SUFFIX,tenbyfotolia.com
-DOMAIN-SUFFIX,thawte.com
 DOMAIN-SUFFIX,toutapp.com
+DOMAIN-SUFFIX,tubemogul.com
 DOMAIN-SUFFIX,typekit.com
 DOMAIN-SUFFIX,typekit.net
-DOMAIN-SUFFIX,verisign.com
 DOMAIN-SUFFIX,votolia.com
 DOMAIN-SUFFIX,worldsecureemail.com
 DOMAIN-SUFFIX,worldsecuresystems.com
-DOMAIN-KEYWORD,adobe
-# Live additions from MetaCubeX/meta-rules-dat geosite
-DOMAIN,adobeereg.com
-DOMAIN,crl.versign.net
-DOMAIN,ood.opsource.net
-DOMAIN-SUFFIX,adobestats.io
-DOMAIN-SUFFIX,advertising.adobe.com
-DOMAIN-SUFFIX,tubemogul.com
